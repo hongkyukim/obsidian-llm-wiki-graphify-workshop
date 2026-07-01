@@ -1,0 +1,17 @@
+name: workshop-ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8  # v5
+      - uses: actions/setup-python@e797f83bcb11b83ae66e0230d6156d7c80228e7c  # v6
+        with:
+          python-version: '3.11'
+      - run: python3 -m py_compile scripts/*.py
+      - run: python3 -m unittest discover -s tests -v
+      - run: make demo

@@ -1,0 +1,20 @@
+[
+  {
+    "owner": "karpathy",
+    "repo": "llm.c",
+    "why": "A compact, code-heavy LLM training repository that anchors the LLM systems side of the wiki.",
+    "concepts": ["llm-training", "c-implementation", "reproducible-research"]
+  },
+  {
+    "owner": "obsidianmd",
+    "repo": "obsidian-sample-plugin",
+    "why": "A small official Obsidian plugin repository that grounds the Obsidian ecosystem side of the workshop.",
+    "concepts": ["obsidian-plugin", "note-taking", "typescript-plugin"]
+  },
+  {
+    "owner": "NousResearch",
+    "repo": "hermes-agent",
+    "why": "A real AI agent codebase that demonstrates skills, memory, terminal tooling, and long-lived workflows.",
+    "concepts": ["ai-agent", "skills", "memory", "workflow-automation"]
+  }
+]

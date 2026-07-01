@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local environment and credentials
+.env
+*.local
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Generated optional files
+vault/graph/*.svg
