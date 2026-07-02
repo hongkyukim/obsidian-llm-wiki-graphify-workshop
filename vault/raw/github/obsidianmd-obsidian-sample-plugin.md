@@ -1,7 +1,7 @@
 ---
 source_url: https://github.com/obsidianmd/obsidian-sample-plugin
-ingested: 2026-06-30
-sha256: 6e3d7b13a9836761a249c10c03ad196a6ca13208092663a27776f895d6b0593e
+ingested: 2026-07-01
+sha256: 949444c59d0aa042b8ffc622c602e28e8ccbc83ea6c7fd81406a2d6deabace4d
 repo: obsidianmd/obsidian-sample-plugin
 kind: github-repo-capture
 ---
@@ -16,8 +16,8 @@ A small official Obsidian plugin repository that grounds the Obsidian ecosystem 
 - description: Template for Obsidian community plugins with build configuration and development best practices.
 - default_branch: master
 - language: TypeScript
-- stars: 4351
-- forks: 1730
+- stars: 4354
+- forks: 1731
 - open_issues: 21
 - license: 0BSD
 - pushed_at: 2026-06-30T21:59:01Z

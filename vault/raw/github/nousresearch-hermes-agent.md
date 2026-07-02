@@ -1,7 +1,7 @@
 ---
 source_url: https://github.com/NousResearch/hermes-agent
-ingested: 2026-06-30
-sha256: 9581b624b6a63dbdb7e7634c4d1d0fa88b5bfc83731dbc24478f8a60ed35a7a9
+ingested: 2026-07-01
+sha256: b74ca32745434731d0104712f5060a1caaa41164d41dd0cb3f75fadca5f0f12d
 repo: NousResearch/hermes-agent
 kind: github-repo-capture
 ---
@@ -16,11 +16,11 @@ A real AI agent codebase that demonstrates skills, memory, terminal tooling, and
 - description: The agent that grows with you
 - default_branch: main
 - language: Python
-- stars: 206623
-- forks: 37389
-- open_issues: 24770
+- stars: 207230
+- forks: 37559
+- open_issues: 24704
 - license: MIT
-- pushed_at: 2026-07-01T03:58:31Z
+- pushed_at: 2026-07-01T21:34:52Z
 - html_url: https://github.com/NousResearch/hermes-agent
 - topics: ai, ai-agent, ai-agents, anthropic, chatgpt, claude, claude-code, clawdbot, codex, hermes, hermes-agent, llm, moltbot, nous-research, openai, openclaw
 - workshop_concepts: ai-agent, skills, memory, workflow-automation

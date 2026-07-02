@@ -1,7 +1,7 @@
 ---
 source_url: https://github.com/karpathy/llm.c
-ingested: 2026-06-30
-sha256: 69d31f4df2f1c3196dc6803f768d61b81c82c7d7bc9174c87c47d56ab677b7c1
+ingested: 2026-07-01
+sha256: 4844896f1e6cf44586561b58ddcd0baa319d612d1c1446b17762ead16f269bf7
 repo: karpathy/llm.c
 kind: github-repo-capture
 ---
@@ -16,8 +16,8 @@ A compact, code-heavy LLM training repository that anchors the LLM systems side 
 - description: LLM training in simple, raw C/CUDA
 - default_branch: master
 - language: Cuda
-- stars: 30391
-- forks: 3677
+- stars: 30401
+- forks: 3679
 - open_issues: 223
 - license: MIT
 - pushed_at: 2025-06-26T17:03:40Z

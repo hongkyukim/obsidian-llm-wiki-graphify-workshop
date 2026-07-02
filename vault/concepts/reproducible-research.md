@@ -1,7 +1,7 @@
 ---
 title: Reproducible Research
-created: 2026-06-30
-updated: 2026-06-30
+created: 2026-07-01
+updated: 2026-07-01
 type: concept
 tags: [concept, workflow, github]
 sources: []

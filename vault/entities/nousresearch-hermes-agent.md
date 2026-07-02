@@ -1,7 +1,7 @@
 ---
 title: NousResearch/hermes-agent
-created: 2026-06-30
-updated: 2026-06-30
+created: 2026-07-01
+updated: 2026-07-01
 type: entity
 tags: [github, open-source, project]
 sources: [raw/github/nousresearch-hermes-agent.md]
@@ -23,8 +23,8 @@ A real AI agent codebase that demonstrates skills, memory, terminal tooling, and
 | Field | Value |
 |---|---|
 | Language | Python |
-| Stars | 206623 |
-| Forks | 37389 |
+| Stars | 207230 |
+| Forks | 37559 |
 | Default branch | main |
 | License | MIT |
 | URL | https://github.com/NousResearch/hermes-agent |

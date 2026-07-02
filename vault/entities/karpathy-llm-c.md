@@ -1,7 +1,7 @@
 ---
 title: karpathy/llm.c
-created: 2026-06-30
-updated: 2026-06-30
+created: 2026-07-01
+updated: 2026-07-01
 type: entity
 tags: [github, open-source, project]
 sources: [raw/github/karpathy-llm-c.md]
@@ -23,8 +23,8 @@ A compact, code-heavy LLM training repository that anchors the LLM systems side 
 | Field | Value |
 |---|---|
 | Language | Cuda |
-| Stars | 30391 |
-| Forks | 3677 |
+| Stars | 30401 |
+| Forks | 3679 |
 | Default branch | master |
 | License | MIT |
 | URL | https://github.com/karpathy/llm.c |

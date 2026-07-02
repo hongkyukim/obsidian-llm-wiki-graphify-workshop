@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every curated wiki page should be listed here.
-> Last updated: 2026-06-30 | Total pages: 16
+> Last updated: 2026-07-01 | Total pages: 16
 
 ## Entities
 - [[karpathy-llm-c]] — GitHub repository entity page.

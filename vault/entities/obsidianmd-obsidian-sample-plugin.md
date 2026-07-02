@@ -1,7 +1,7 @@
 ---
 title: obsidianmd/obsidian-sample-plugin
-created: 2026-06-30
-updated: 2026-06-30
+created: 2026-07-01
+updated: 2026-07-01
 type: entity
 tags: [github, open-source, project]
 sources: [raw/github/obsidianmd-obsidian-sample-plugin.md]
@@ -23,8 +23,8 @@ A small official Obsidian plugin repository that grounds the Obsidian ecosystem 
 | Field | Value |
 |---|---|
 | Language | TypeScript |
-| Stars | 4351 |
-| Forks | 1730 |
+| Stars | 4354 |
+| Forks | 1731 |
 | Default branch | master |
 | License | 0BSD |
 | URL | https://github.com/obsidianmd/obsidian-sample-plugin |
